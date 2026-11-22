@@ -1,0 +1,37 @@
+/* All thirty entrance objects occupy a slot, including the corners and middle. */
+.home-v9.dark-entry26 {height:100svh;min-height:620px;padding:34px 6% 132px;isolation:isolate;}
+.dark-entry26 .home-dark-field8 {position:absolute;inset:165px 5.5% 132px;height:auto;min-height:0;margin:0;z-index:2;}
+.dark-entry26 .original-roof {position:relative;z-index:0;pointer-events:none;}
+.dark-entry26 .scattered-object {padding:0;border:0;background:none;cursor:pointer;overflow:visible;}
+.dark-entry26 .scattered-object > svg {display:block;width:100%;height:100%;overflow:visible;}
+.dark-entry26 .home-footer7 {position:absolute;bottom:30px;left:5.5%;right:5.5%;margin:0;pointer-events:none;}
+.dark-entry26 .home-footer-hint9 {max-width:25em;text-align:right;}
+.dark-entry26 .night-mask8 {z-index:4;background:radial-gradient(circle 220px at var(--spot-x) var(--spot-y),transparent 0,transparent 28%,rgb(48 55 53 / .13) 54%,rgb(48 55 53 / .76) 100%);}
+.dark-entry26 .scattered-object.responding26 {z-index:6;}
+.dark-entry26 .scattered-object.responding26::after {content:'';position:absolute;inset:8%;border:.25px solid currentColor;border-radius:50%;pointer-events:none;animation:entry-ring26 .8s ease-out both;}
+.dark-entry26 .scattered-object:focus-visible {outline:.5px dashed currentColor;outline-offset:4px;}
+.home-v9.dark-entry26 .cord-area.cord-cue26 {top:28px;right:2.5%;width:132px;z-index:13;}
+.cord-cue26 #cord {cursor:ns-resize;}
+.home-v9.dark-entry26 #cord {width:64px;height:118px;}
+.home-v9.dark-entry26 #cord i {left:31px;height:83px;}
+.home-v9.dark-entry26 #cord b {left:24px;top:81px;width:14px;height:29px;animation:cord-invite26 2.8s ease-in-out infinite;}
+.cord-cue26 > #cord-hint26 {opacity:1;display:block;font-size:10px;letter-spacing:.065em;line-height:1.5;}
+.cord-cue26 #cord-hint26 small {display:block;font-size:10px;letter-spacing:.025em;line-height:1.8;white-space:nowrap;}
+.cord-cue26 .cord-arrow26 {display:inline-block;margin-left:5px;font-size:19px;line-height:12px;color:#FFFF00;animation:cord-arrow26 2.8s ease-in-out infinite;}
+.cord-cue26 > .cord-instruction26 {display:block;margin-top:4px;opacity:.7;font-size:9px;letter-spacing:.025em;}
+.cord-cue26.prompted26 #cord-hint26 {animation:cord-prompt26 .9s ease-out;}
+.cord-cue26 .entry-status26 {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;}
+@keyframes entry-ring26 {from{transform:scale(.75);opacity:.75}to{transform:scale(1.38);opacity:0}}
+@keyframes cord-invite26 {0%,40%,100%{transform:translateY(0);box-shadow:0 0 0 0 #FFFF0000}55%{transform:translateY(7px);box-shadow:0 0 0 7px #FFFF001C}70%{transform:translateY(0);box-shadow:0 0 0 13px #FFFF0000}}
+@keyframes cord-arrow26 {0%,40%,100%{transform:translateY(0);opacity:.7}55%{transform:translateY(5px);opacity:1}70%{transform:translateY(0)}}
+@keyframes cord-prompt26 {0%,100%{transform:translateY(0)}45%{transform:translateY(5px);color:#FFFF00}}
+@media(max-width:720px){
+  .home-v9.dark-entry26 {min-height:630px;padding:28px 6% 130px;}
+  .dark-entry26 .home-dark-field8 {inset:170px 4% 150px;}
+  .home-v9.dark-entry26 .original-roof {width:75%;margin:40px 0 0;}
+  .home-v9.dark-entry26 .cord-area.cord-cue26 {top:16px;right:1%;width:124px;}
+  .dark-entry26 .home-footer7 {bottom:100px;left:5%;right:5%;display:flex;align-items:end;gap:16px;}
+  .dark-entry26 .home-footer-hint9 {font-size:8px;max-width:13em;line-height:1.7;}
+  .dark-entry26 .home-coordinate9 {max-width:60%;}
+}
+@media(prefers-reduced-motion:reduce){.cord-cue26 #cord b,.cord-cue26 .cord-arrow26,.dark-entry26 .scattered-object.responding26::after,.cord-cue26.prompted26 #cord-hint26 {animation:none!important;}}

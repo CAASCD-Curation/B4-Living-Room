@@ -1,0 +1,3 @@
+/* The measured eaves and the full cord hint stay above the furniture area. */
+.home-v9.organic-entry27 .home-dark-field8 {top:var(--entry-top27,240px);bottom:142px;}
+@media(max-width:720px){.home-v9.organic-entry27 .home-dark-field8 {top:var(--entry-top27,225px);bottom:150px;}}

@@ -1,0 +1,55 @@
+/* Only furniture drawing surfaces change. Houses, photo frames and page tools keep their existing style. */
+svg.furniture-drawing.silhouette23 .furniture-outline,
+svg.furniture-drawing.silhouette23 .furniture-outline > *,
+svg.pin-silhouette23 > g,
+svg.pin-silhouette23 > g > * {
+  fill: currentColor;
+  stroke: currentColor;
+  stroke-width: .25px !important;
+  vector-effect: non-scaling-stroke;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+.planned-store21 .room-rug17 svg.silhouette23 *,
+.grounded-store22 .room-rug17 svg.silhouette23 * { stroke-width: .25px !important; }
+.data-furniture20:hover { filter: none; }
+.page-folder21 > .folder-open21 > svg.pin-silhouette23 { filter: none; }
+/* A solid, single-color cabinet surround with an empty working surface. */
+#pin-panel.bookcase20 {
+  --cabinet-silhouette23: #89CAEA;
+  border: .25px solid var(--cabinet-silhouette23);
+  border-radius: 8px 8px 0 0;
+  box-shadow: inset 7px 0 0 var(--cabinet-silhouette23), inset -7px 0 0 var(--cabinet-silhouette23);
+}
+#pin-panel.bookcase20::before, #pin-panel.bookcase20::after { display: none; }
+#pin-panel.bookcase20 .cabinet-crown20 {
+  top: -8px;
+  height: 13px;
+  left: -.25px;
+  right: -.25px;
+  background: var(--cabinet-silhouette23);
+  border: .25px solid var(--cabinet-silhouette23);
+  border-radius: 8px 8px 0 0;
+}
+#pin-panel.bookcase20 .cabinet-crown20 i { display: none; }
+#pin-panel.bookcase20 .cabinet-feet20 {
+  bottom: -7px;
+  left: -.25px;
+  right: -.25px;
+  height: 8px;
+  background: var(--cabinet-silhouette23);
+  border: .25px solid var(--cabinet-silhouette23);
+}
+#pin-panel.bookcase20 .cabinet-feet20::before,
+#pin-panel.bookcase20 .cabinet-feet20::after {
+  width: 13px;
+  height: 9px;
+  bottom: -9px;
+  border: .25px solid var(--cabinet-silhouette23);
+  background: var(--cabinet-silhouette23);
+  border-radius: 0 0 3px 3px;
+}
+#pin-panel.bookcase20.drop-ready {
+  border-color: var(--cabinet-silhouette23) !important;
+  box-shadow: inset 7px 0 0 var(--cabinet-silhouette23), inset -7px 0 0 var(--cabinet-silhouette23) !important;
+}

@@ -1,0 +1,12 @@
+/* Layout only. All artwork retains its original pixels, canvas, color and proportions. */
+.exhibition-originals32 .original-posters-grid32{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:25px;align-items:start}
+.exhibition-originals32 .original-wayfinding-grid32{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:58px 7%;align-items:start}
+.exhibition-originals32 .original-figure32{margin:0;min-width:0}
+.exhibition-originals32 .original-stage32{display:flex;align-items:center;justify-content:center;width:100%;padding:0;background:transparent;border:0;box-shadow:none}
+.exhibition-originals32 .original-sign32 .original-stage32{height:430px}
+.exhibition-originals32 .original-image32{display:block!important;position:static!important;width:auto!important;height:auto!important;max-width:100%!important;max-height:100%!important;object-fit:contain!important;object-position:center!important;opacity:1!important;filter:none!important;transform:none!important;mix-blend-mode:normal!important;clip-path:none!important;mask:none!important;margin:0!important;padding:0!important;border:0!important;box-shadow:none!important;outline:0!important;border-radius:0!important}
+.exhibition-originals32 .original-poster32 .original-image32{width:100%!important;max-height:none!important}
+.exhibition-originals32 .original-figure32>figcaption{display:flex;justify-content:space-between;align-items:baseline;gap:15px;margin-top:20px;padding-top:14px;border-top:.5px solid rgb(48 55 53 / .25);font-size:14px;line-height:1.6;letter-spacing:.025em}
+.exhibition-originals32 .original-figure32>figcaption>span:first-child{font-size:20px}
+@media(max-width:1000px){.exhibition-originals32 .original-posters-grid32{gap:18px}.exhibition-originals32 .original-sign32 .original-stage32{height:350px}}
+@media(max-width:700px){.exhibition-originals32 .original-posters-grid32{display:block}.exhibition-originals32 .original-poster32{max-width:470px;margin:0 auto 45px}.exhibition-originals32 .original-wayfinding-grid32{display:block}.exhibition-originals32 .original-sign32{margin-bottom:45px}.exhibition-originals32 .original-sign32 .original-stage32{height:auto;min-height:180px;max-height:none}.exhibition-originals32 .original-sign32 .original-image32{max-height:460px!important}.exhibition-originals32 .original-figure32>figcaption{margin-top:18px}}

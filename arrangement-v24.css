@@ -1,0 +1,16 @@
+/* More even dark scatter; keep the original flashlight, palette and interactions. */
+.home-v9 .home-dark-field8 .scattered-object {
+  width:var(--scatter-size24,100px);
+  height:calc(var(--scatter-size24,100px) * .8);
+}
+/* Compact frontal room: back-row joinery, central seating and a small shared rug. */
+.storage-room17.balanced-store24 {
+  aspect-ratio:1200 / 1000;
+  height:auto;
+  min-height:0;
+}
+.balanced-store24 .room-wall17 { inset:0 0 69%; }
+.balanced-store24 .room-ground17 { inset:31% 0 0; }
+.balanced-store24 .room-furniture17 > svg { overflow:visible; }
+.balanced-store24 .room-rug17:hover,
+.balanced-store24 .room-rug17:focus-visible { z-index:1 !important; }
