@@ -1,0 +1,20 @@
+@font-face{font-family:'Provided Source Han Light';src:url('assets/fonts/SourceHanSansSC-Light.otf') format('opentype');font-weight:300;font-style:normal;font-display:swap}
+/* Fixed icon and caption rows keep all labels on a shared horizontal baseline. */
+#floating-nav .nav-capsule>button{display:grid;grid-template-columns:1fr;grid-template-rows:22px 14px;gap:2px;align-content:center;justify-items:center}
+#floating-nav .nav-capsule>button>svg{grid-row:1;align-self:center;justify-self:center}
+#floating-nav .nav-capsule>button>span:last-child:not(.role-glyph10),.pane20 #floating-nav .nav-capsule>button>span:last-child:not(.role-glyph10){grid-row:2;display:block;height:14px;font-family:'Provided Source Han Light',sans-serif!important;font-weight:300!important;font-size:11px!important;line-height:14px!important}
+#floating-nav .nav-capsule>.role-choice10>.role-glyph10{grid-row:1/-1;align-self:center;justify-self:center;height:22px;font-family:'Provided Source Han Light',sans-serif!important;font-weight:300!important;font-size:20px!important;line-height:22px!important}
+#top-actions11 .top-action-group11>.tool-button11{display:grid;grid-template-columns:1fr;grid-template-rows:22px 14px;gap:2px;padding:3px;align-content:center;justify-items:center}
+#top-actions11 .top-action-group11>.tool-button11>svg{grid-row:1;align-self:center;justify-self:center}
+#top-actions11 .top-action-group11>.tool-button11>span{grid-row:2;display:block;height:14px;font-family:'Provided Source Han Light',sans-serif!important;font-weight:300!important;font-size:11px!important;line-height:14px!important}
+.frame-toolbar29 .view-switch11>.tool-button11{display:grid;grid-template-columns:1fr;grid-template-rows:20px 14px;gap:2px;align-content:center;justify-items:center}
+.frame-toolbar29 .view-switch11>.tool-button11>svg{grid-row:1;align-self:center;justify-self:center}
+.frame-toolbar29 .view-switch11>.tool-button11>span{grid-row:2;display:block;height:14px;font-family:'Provided Source Han Light',sans-serif!important;font-weight:300!important;font-size:11px!important;line-height:14px!important}
+#floating-nav .site-menu7>a{font-family:'Provided Source Han Light',sans-serif;font-weight:300;font-size:12px}
+.dark-entry26 .central-lamp29 #cord,.dark-entry26 .central-lamp29 #cord:focus,.dark-entry26 .central-lamp29 #cord:focus-visible{border:0!important;outline:0!important;box-shadow:none!important}
+.dark-entry26 .central-lamp29 #cord:focus-visible svg{filter:drop-shadow(0 0 10px rgb(255 255 0 / .55))}
+.dark-entry26 .central-lamp29 #lamp-hint29{display:none!important}
+.home-v9.dark-entry26 .home-footer7{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:180px;align-items:end}
+.home-v9.dark-entry26 .home-footer-hint9{max-width:none;margin:0;font-family:'Provided Source Han Light',sans-serif;font-weight:300;font-size:inherit;line-height:inherit;color:inherit;opacity:.6;justify-self:end;text-align:right}
+.home-v9.dark-entry26 .home-footer-hint9.footer-translation34{justify-self:start;text-align:left}
+@media(max-width:700px){#floating-nav .nav-capsule>button{grid-template-rows:20px 13px;gap:1px}#floating-nav .nav-capsule>button>span:last-child:not(.role-glyph10),.pane20 #floating-nav .nav-capsule>button>span:last-child:not(.role-glyph10){height:13px;font-size:10px!important;line-height:13px!important}#floating-nav .nav-capsule>.role-choice10>.role-glyph10{font-size:19px!important}#top-actions11 .top-action-group11>.tool-button11{grid-template-rows:21px 13px;gap:1px}#top-actions11 .top-action-group11>.tool-button11>span{height:13px;font-size:10px!important;line-height:13px!important}.frame-toolbar29 .view-switch11>.tool-button11>span{font-size:10px!important}#floating-nav .site-menu7>a{font-size:11px}.home-v9.dark-entry26 .home-footer7{column-gap:24px}.home-v9.dark-entry26 .home-footer-hint9{font-size:8px;line-height:1.7}}

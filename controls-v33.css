@@ -1,0 +1,19 @@
+/* Only the annotated controls are resized; artwork and content keep their styles. */
+#floating-nav{max-width:calc(100vw - 24px)}
+#floating-nav .nav-capsule{gap:2px;padding:5px;border-radius:32px;box-sizing:border-box}
+#floating-nav .nav-capsule>button{width:46px;min-width:46px;height:48px;padding:4px 3px;gap:4px;border-radius:25px}
+#floating-nav .nav-capsule>button svg{width:20px;height:20px}
+#floating-nav .role-glyph10{width:20px;height:20px;font-size:20px!important;line-height:20px!important}
+#floating-nav .nav-capsule>button>span:last-child,.pane20 #floating-nav .nav-capsule>button>span:last-child{font-family:'Provided Source Han',sans-serif;font-size:12px!important;line-height:1.2;letter-spacing:0;white-space:nowrap}
+#top-actions11 .top-action-group11{padding:4px;gap:2px;border-radius:14px}
+#top-actions11 .top-action-group11>.tool-button11{width:46px;height:44px;padding:4px 3px;gap:3px;border-radius:10px}
+#top-actions11 .top-action-group11>.tool-button11 svg{width:20px;height:20px}
+#top-actions11 .top-action-group11>.pin-dock svg{width:24px;height:24px}
+#top-actions11 .top-action-group11>.tool-button11>span,.frame-toolbar29 .tool-button11>span{font-family:'Provided Source Han',sans-serif;font-size:12px!important;line-height:1.2;letter-spacing:0;white-space:nowrap}
+.frame-toolbar29 .view-switch11{gap:2px;padding:3px 5px}
+.frame-toolbar29 .view-switch11>.tool-button11{width:44px;height:44px;gap:3px;padding:3px}
+.frame-toolbar29 .view-switch11>.tool-button11 svg{width:17px;height:17px}
+#floating-nav .site-menu7{bottom:calc(100% + 8px);width:100%;min-width:0;max-width:calc(100vw - 24px);box-sizing:border-box;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;padding:10px 6px}
+#floating-nav .site-menu7>a{display:flex;align-items:center;justify-content:center;min-width:0;min-height:32px;margin:0;padding:5px 3px;text-align:center;white-space:nowrap;font-family:'Provided Source Han',sans-serif;font-size:13px;line-height:1.4}
+.home-v9 .home-footer-hint9{margin-left:auto}
+@media(max-width:700px){#floating-nav .nav-capsule{gap:1px;padding:4px}#floating-nav .nav-capsule>button{width:40px;min-width:40px;height:44px;padding:3px 2px;gap:3px}#floating-nav .nav-capsule>button>span:last-child{font-size:11px!important}#floating-nav .nav-capsule>button svg{width:18px;height:18px}#floating-nav .role-glyph10{width:18px;height:18px;font-size:19px!important;line-height:18px!important}#top-actions11 .top-action-group11>.tool-button11{width:40px;height:42px}#top-actions11 .top-action-group11>.tool-button11>span{font-size:11px!important}#floating-nav .site-menu7{padding:8px 4px}#floating-nav .site-menu7>a{font-size:12px}}

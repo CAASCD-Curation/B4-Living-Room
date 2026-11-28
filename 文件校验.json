@@ -1,6 +1,6 @@
 {
-  "version": 32,
-  "based_on": 31,
+  "version": 34,
+  "based_on": 33,
   "files": {
     "arrangement-v24.css": {
       "bytes": 676,
@@ -81,6 +81,10 @@
     "assets/fonts/Helvetica-Regular.ttf": {
       "bytes": 83644,
       "sha256": "17c8901f777d5993c6efbc03fd29635eafe58ce481f95d770e5b7e7e8af60e6a"
+    },
+    "assets/fonts/SourceHanSansSC-Light.otf": {
+      "bytes": 16329916,
+      "sha256": "0290ca0a1b0ae9e76f1260d769ba0a8dc24d9f6fe89945565683a0da789e303c"
     },
     "assets/fonts/SourceHanSansSC-Regular.woff": {
       "bytes": 13589116,
@@ -3346,6 +3350,22 @@
       "bytes": 24236,
       "sha256": "bffcb1578c51c81e311304ef8c661fb437616ff45bf41e558075a83225797ef2"
     },
+    "controls-v33.css": {
+      "bytes": 2662,
+      "sha256": "47108d6dcac2e91796e6693f57fde458acddde1f517bb78dd7d3c6fc9c4b86ab"
+    },
+    "controls-v33.js": {
+      "bytes": 2432,
+      "sha256": "e739346c5b389a4ab4b3080b0f197651bab1638526fda32296e615ef3a54f4fe"
+    },
+    "controls-v34.css": {
+      "bytes": 3868,
+      "sha256": "716da4064e07ce1cab69985217b5cb7510761969595cc2064a8cdb522b52a64c"
+    },
+    "controls-v34.js": {
+      "bytes": 1095,
+      "sha256": "def20faa8980b61c9f4304c57198c0a42d1f3b97ae92ac7be5d7f38c3da98f23"
+    },
     "credits-v22.js": {
       "bytes": 35820,
       "sha256": "5b8a2f99786ac2fbe9988d1800a304008e49104b4f9ce4e3ae6bbcb9e4f28dd3"
@@ -3427,8 +3447,8 @@
       "sha256": "ff97e1983cbb54ee21b7ae4d25e6812590ffd1736609060f7476adccbf263d5e"
     },
     "index.html": {
-      "bytes": 3626,
-      "sha256": "65eaed2b57d707763d94815264751f097a23b95b09887aa6c41da98d876cc27c"
+      "bytes": 3798,
+      "sha256": "ab0377e81b0cbd1b6180c5fd81ddff3553e3800255da108fee544dbc36afb216"
     },
     "interactions-v22.js": {
       "bytes": 9668,
@@ -3571,8 +3591,8 @@
       "sha256": "257c85f4b1c50c6cd78b7fa61e33f94ee488c8fd4060482f4722c7307375814e"
     },
     "使用说明.txt": {
-      "bytes": 1323,
-      "sha256": "e27432fd2eb39448d2ab413187b013e1802a7199a343dbf374346a803426784a"
+      "bytes": 1200,
+      "sha256": "f4064beabf55aa016a64842436b3034d6b24d479459bdaf17605756f82773e7d"
     },
     "分类复核_v12.json": {
       "bytes": 37554,
@@ -3643,8 +3663,8 @@
       "sha256": "6c611f5c6e748e3db5379051e66c960c146c97d718ddde5fc8f25626de08e858"
     },
     "验证记录.txt": {
-      "bytes": 1414,
-      "sha256": "0381b8ea94d110a784f54ad7eb276c93f3e3610c0c2841a9b8fc453c953b4a39"
+      "bytes": 1299,
+      "sha256": "3239b30656144bfea0a3d1eb30fa444b84f3657b2a667f616f30788b160fa518"
     }
   }
 }
